@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MCCO — Mining, Energy & Advisory</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icone.svg" />
+    <meta
+      name="description"
+      content="Mining Consulting Corporation Office — Strategic advisory, mining, energy and infrastructure solutions."
+    />
+
+    <!-- Aperçu lors du partage (WhatsApp, LinkedIn, X, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MCCO | Mining & Advisory" />
+    <meta
+      property="og:description"
+      content="Mining Consulting Corporation Office — Strategic advisory, mining, energy and infrastructure solutions."
+    />
+
+    <meta property="og:image" content="assets/mco.jpeg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased selection:bg-gold selection:text-black">
+    <div class="fixed top-0 left-0 right-0 h-1 bg-linenDark z-50">
+      <div id="progress" class="h-full bg-gold w-0"></div>
+    </div>
+
+    <header
+      class="sticky top-1 -mb-[72px] z-40 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-2"
+    >
+      <nav
+        class="bg-sage-900/85 backdrop-blur-md border border-gold/25 rounded-lg shadow-soft px-4 sm:px-6 py-3 flex items-center justify-between"
+      >
+        <a href="#top" class="flex items-center gap-3 group">
+          <div
+            class="w-10 h-10 rounded-md bg-black border border-gold/40 flex items-center justify-center shrink-0 transition-colors"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#D4AF5A"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 3h12l4 6-10 13L2 9Z" />
+              <path d="M11 3 8 9l4 13 4-13-3-6" />
+              <path d="M2 9h20" />
+            </svg>
+          </div>
+          <div>
+            <span
+              class="font-serif text-xl font-bold tracking-tight text-white block leading-none"
+              >MCCO</span
+            >
+            <span
+              class="text-[11px] uppercase tracking-widest text-linen/60 font-medium"
+              >Mining Consulting Corp. Office</span
+            >
+          </div>
+        </a>
+
+   
+        <div class="hidden lg:flex items-center gap-1 text-sm text-linen/70">
+          <a
+            href="#expertise"
+            class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 hover:text-white transition-colors"
+            >Expertise</a
+          >
+          <a
+            href="#divisions"
+            class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 hover:text-white transition-colors"
+            >Divisions</a
+          >
+          <a
+            href="#why"
+            class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 hover:text-white transition-colors"
+            >Why MCCO</a
+          >
+          <a
+            href="#approach"
+            class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 hover:text-white transition-colors"
+            >Our approach</a
+          >
+          <a
+            href="#leadership"
+            class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 hover:text-white transition-colors"
+            >Leadership</a
+          >
+          <a
+            href="#team"
+            class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 hover:text-white transition-colors"
+            >Team</a
+          >
+          <a
+            href="#contact"
+            class="nav-link px-3 py-1.5 rounded-md hover:bg-white/10 hover:text-white transition-colors"
+            >Contact</a
+          >
+        </div>
+        <div class="flex items-center gap-2">
+          <a
+            href="#divisions"
+            class="hidden xl:inline-block px-3.5 py-2 rounded-md bg-gold text-black text-xs font-bold hover:brightness-110 transition-all"
+            >Explore divisions</a
+          >
+          <button
+            id="menu-btn"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            class="lg:hidden w-10 h-10 rounded-md border border-white/20 text-white flex items-center justify-center hover:bg-white/10"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+      <div
+        id="mobile-menu"
+        class="hidden lg:hidden absolute inset-x-4 sm:inset-x-6 top-full mt-1 bg-sage-900/95 backdrop-blur-md border border-gold/25 rounded-lg shadow-soft p-3 max-h-[calc(100vh-96px)] overflow-y-auto"
+      >
+        <a
+          href="#expertise"
+          class="nav-link block px-3 py-2.5 rounded-md text-sm text-linen/85 hover:bg-white/10"
+          >Expertise</a
+        >
+        <a
+          href="#divisions"
+          class="nav-link block px-3 py-2.5 rounded-md text-sm text-linen/85 hover:bg-white/10"
+          >Divisions</a
+        >
+        <a
+          href="#why"
+          class="nav-link block px-3 py-2.5 rounded-md text-sm text-linen/85 hover:bg-white/10"
+          >Why MCCO</a
+        >
+        <a
+          href="#approach"
+          class="nav-link block px-3 py-2.5 rounded-md text-sm text-linen/85 hover:bg-white/10"
+          >Our approach</a
+        >
+        <a
+          href="#leadership"
+          class="nav-link block px-3 py-2.5 rounded-md text-sm text-linen/85 hover:bg-white/10"
+          >Leadership</a
+        >
+        <a
+          href="#team"
+          class="nav-link block px-3 py-2.5 rounded-md text-sm text-linen/85 hover:bg-white/10"
+          >Team</a
+        >
+        <a
+          href="#contact"
+          class="nav-link block mt-3 px-3 py-2.5 rounded-md bg-gold text-black text-sm font-bold text-center"
+          >Contact</a
+        >
+      </div>
+    </header>
+
+    <main id="top">
+      <section
+        id="overview"
+        class="relative isolate bg-sage-900 text-linen pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden border-b-4 border-gold"
+      >
+        <div
+          class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold/10 blur-3xl -z-10"
+        ></div>
+        <div
+          class="absolute top-40 -left-24 w-80 h-80 rounded-full bg-gold/5 blur-3xl -z-10"
+        ></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-4xl mx-auto text-center">
+            <div
+              class="mx-auto w-20 h-20 rounded-xl bg-black border border-gold/40 flex items-center justify-center mb-6"
+            >
+              <svg
+                class="w-11 h-11"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4AF5A"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6 3h12l4 6-10 13L2 9Z" />
+                <path d="M11 3 8 9l4 13 4-13-3-6" />
+                <path d="M2 9h20" />
+              </svg>
+            </div>
+            <p
+              class="font-serif text-2xl sm:text-3xl font-bold text-white leading-none mb-1"
+            >
+              MCCO
+            </p>
+            <p
+              class="text-xs uppercase tracking-[0.2em] text-gold font-semibold mb-10"
+            >
+              Mining Consulting Corporation Office
+            </p>
+            <div
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-gold/40 text-gold text-xs sm:text-sm font-semibold tracking-wide mb-6"
+            >
+              <span
+                class="w-2 h-2 rounded-full bg-terracotta-500 animate-pulse"
+              ></span>
+              Five principal divisions
+            </div>
+            <h1
+              class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.12] tracking-tight mb-6"
+            >
+              Our
+              <span class="italic font-semibold text-gold">business</span>
+              divisions
+            </h1>
+            <p
+              class="text-base sm:text-lg lg:text-xl text-linen/70 max-w-2xl mx-auto leading-relaxed mb-8"
+            >
+              MCCO operates through five principal divisions. Select one to see
+              the <strong class="text-white font-semibold">services</strong> it
+              offers and the
+              <strong class="text-white font-semibold">clients</strong> it
+              serves.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3 mb-14">
+              <a
+                href="#divisions"
+                class="px-6 py-3.5 rounded-lg bg-gold text-black font-bold text-sm hover:brightness-110 transition-all"
+                >Explore the divisions</a
+              >
+              <a
+                href="#contact"
+                class="px-6 py-3.5 rounded-lg border border-white/25 text-white font-semibold text-sm hover:bg-white/10 transition-all"
+                >Get in touch</a
+              >
+            </div>
+          </div>
+          <div
+            id="cards"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5"
+          ></div>
+        </div>
+      </section>
+
+      <!-- TODO: remplacer les X par les vrais chiffres -->
+      <section
+        id="stats"
+        class="bg-linen border-b border-black/10 py-12 reveal"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <dl
+            id="stats-grid"
+            class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center"
+          ></dl>
+        </div>
+      </section>
+
+      <section
+        id="expertise"
+        class="py-16 sm:py-24 bg-white border-y border-black/10 reveal"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4"
+          >
+            <div>
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-terracotta-600 block mb-2"
+                >Areas of expertise</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-4xl font-bold text-sage-900"
+              >
+                Ten fields, one office
+              </h2>
+            </div>
+            <p class="text-sm text-muted max-w-md">
+              From the ground to the boardroom: technical, financial and
+              investment expertise.
+            </p>
+          </div>
+          <ul
+            id="expertise-list"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"
+          ></ul>
+        </div>
+      </section>
+
+      <section id="divisions" class="py-16 sm:py-24 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4"
+          >
+            <div>
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-terracotta-600 block mb-2"
+                >What we do</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-4xl font-bold text-sage-900"
+              >
+                Services and target clients
+              </h2>
+            </div>
+            <p class="text-sm text-muted max-w-md">
+              Each division works on its own sector, with the support of the
+              whole Group.
+            </p>
+          </div>
+          <div
+            class="bg-linen rounded-xl border border-black/10 shadow-card overflow-hidden"
+          >
+            <div
+              id="tabs"
+              class="flex flex-wrap border-b border-black/10 bg-linen p-2 gap-2"
+              role="tablist"
+              aria-label="Business divisions"
+            ></div>
+            <div
+              id="panel"
+              class="p-6 sm:p-8"
+              role="tabpanel"
+              aria-live="polite"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="why"
+        class="py-16 sm:py-24 bg-white border-t border-black/10 reveal"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 max-w-2xl">
+            <span
+              class="text-xs font-bold uppercase tracking-widest text-terracotta-600 block mb-2"
+              >Why MCCO</span
+            >
+            <h2
+              class="font-serif text-3xl sm:text-4xl font-bold text-sage-900 mb-3"
+            >
+              Our strengths
+            </h2>
+            <p class="text-sm text-muted">
+              What sets MCCO apart on every engagement.
+            </p>
+          </div>
+          <!-- TODO: remplacer les six points par les vrais arguments -->
+          <div
+            id="why-grid"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"
+          >
+            <article
+              class="bg-white rounded-xl p-6 border border-black/10 shadow-card hover:border-gold/60 transition-colors"
+            >
+              <span class="font-serif text-3xl font-bold text-terracotta-600"
+                >01</span
+              >
+              <h3 class="font-serif text-xl font-bold text-sage-900 mt-2 mb-2">
+                Multi-sector expertise
+              </h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Combined technical, financial and commercial capabilities across
+                mining, energy, infrastructure and real estate.
+              </p>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-6 border border-black/10 shadow-card hover:border-gold/60 transition-colors"
+            >
+              <span class="font-serif text-3xl font-bold text-terracotta-600"
+                >02</span
+              >
+              <h3 class="font-serif text-xl font-bold text-sage-900 mt-2 mb-2">
+                High-level institutional access
+              </h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Direct relationships with government decision-makers,
+                regulators, institutional investors and international partners.
+              </p>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-6 border border-black/10 shadow-card hover:border-gold/60 transition-colors"
+            >
+              <span class="font-serif text-3xl font-bold text-terracotta-600"
+                >03</span
+              >
+              <h3 class="font-serif text-xl font-bold text-sage-900 mt-2 mb-2">
+                End-to-end transaction support
+              </h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Guidance from early project identification and valuation through
+                structuring, negotiation and capital raising.
+              </p>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-6 border border-black/10 shadow-card hover:border-gold/60 transition-colors"
+            >
+              <span class="font-serif text-3xl font-bold text-terracotta-600"
+                >04</span
+              >
+              <h3 class="font-serif text-xl font-bold text-sage-900 mt-2 mb-2">
+                Rigorous asset evaluation
+              </h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Objective technical and financial assessments to de-risk
+                investments and identify viable projects.
+              </p>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-6 border border-black/10 shadow-card hover:border-gold/60 transition-colors"
+            >
+              <span class="font-serif text-3xl font-bold text-terracotta-600"
+                >05</span
+              >
+              <h3 class="font-serif text-xl font-bold text-sage-900 mt-2 mb-2">
+                Strategic partnership building
+              </h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Ability to align local operators with credible international
+                financiers and technical partners.
+              </p>
+            </article>
+
+            <article
+              class="bg-white rounded-xl p-6 border border-black/10 shadow-card hover:border-gold/60 transition-colors"
+            >
+              <span class="font-serif text-3xl font-bold text-terracotta-600"
+                >06</span
+              >
+              <h3 class="font-serif text-xl font-bold text-sage-900 mt-2 mb-2">
+                Commercially driven execution
+              </h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Focus on measurable value creation and concrete deal closure
+                rather than pure advisory.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="approach"
+        class="py-16 sm:py-24 bg-linen border-t border-black/10"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="bg-sage-900 text-linen rounded-2xl p-8 sm:p-12 border-t-4 border-gold shadow-soft"
+          >
+            <div class="max-w-3xl mb-10">
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-gold block mb-2"
+                >Our approach · Business perspective</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4"
+              >
+                A commercially oriented organisation
+              </h2>
+              <p class="text-base text-linen/80 leading-relaxed">
+                From a business perspective, the objective is to position MCCO
+                as a serious, strategic and commercially oriented organisation
+                rather than simply a network of contacts.
+              </p>
+            </div>
+
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-8 border-t border-white/10"
+            >
+              <div>
+                <span class="text-xs font-bold text-gold block mb-1">01</span>
+                <h3 class="font-serif text-xl font-bold text-white mb-2">
+                  Strategic positioning
+                </h3>
+                <p class="text-sm text-linen/75 leading-relaxed">
+                  Establish MCCO as a platform for business development,
+                  investment opportunities and strategic partnerships.
+                </p>
+              </div>
+              <div>
+                <span class="text-xs font-bold text-gold block mb-1">02</span>
+                <h3 class="font-serif text-xl font-bold text-white mb-2">
+                  Value creation
+                </h3>
+                <p class="text-sm text-linen/75 leading-relaxed">
+                  Every partnership should generate measurable value for the
+                  parties involved.
+                </p>
+              </div>
+              <div>
+                <span class="text-xs font-bold text-gold block mb-1">03</span>
+                <h3 class="font-serif text-xl font-bold text-white mb-2">
+                  Networking
+                </h3>
+                <p class="text-sm text-linen/75 leading-relaxed">
+                  Build relationships with ministers, government officials,
+                  investors, business leaders and international partners.
+                </p>
+              </div>
+              <div>
+                <span class="text-xs font-bold text-gold block mb-1">04</span>
+                <h3 class="font-serif text-xl font-bold text-white mb-2">
+                  Commercial opportunities
+                </h3>
+                <p class="text-sm text-linen/75 leading-relaxed">
+                  Identify projects, facilitate transactions and connect
+                  credible investors with viable opportunities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        id="leadership"
+        class="relative bg-sage-900 text-linen py-16 sm:py-24 reveal"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center"
+          >
+            <div class="lg:col-span-7 relative">
+              <div
+                class="absolute inset-0 translate-x-3 translate-y-3 border border-gold/50 rounded-xl"
+                aria-hidden="true"
+              ></div>
+              <img
+                src="assets/ceo.jpeg"
+                alt="Herculana Princesse Tshibangu Milemba, Chief Executive Officer of MCCO"
+                width="1280"
+                height="720"
+                loading="lazy"
+                class="relative w-full h-auto rounded-xl border border-gold/40 object-cover object-top"
+              />
+            </div>
+            <div class="lg:col-span-5">
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-gold block mb-3"
+                >Leadership</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight mb-2"
+              >
+                Princesse Herculana Tshibangu Milemba
+              </h2>
+              <p
+                class="text-xs font-bold uppercase tracking-wider text-gold mb-6"
+              >
+                Chief Executive Officer — “Madam PH”
+              </p>
+              <p class="text-linen/75 leading-relaxed mb-4">
+                Princesse herculana Tshibangu Milemba—known as "Madam PH"—is a businesswoman and political figure in the Democratic Republic of the Congo. A candidate in the 2023 legislative elections, she is recognized for her campaign to eradicate hunger through her foundation , the "Parliament of Empty Stomachs" (PVV).
+              </p>
+              <p class="text-linen/75 leading-relaxed">
+               Her primary objective is to support the population, and she harbors ambitions to run in the 2028 presidential election. In the business sector, she founded and  manages companies specializing in the rental of private jets and helicopters. She also founded and  operates a mining consultancy firm. She is an educational promoter. She founded IFIS School, an international school and runs "Herculana-Security," a private security and guarding company.
+              </p>
+              <a
+                href="#contact"
+                class="inline-block mt-8 px-6 py-3.5 rounded-lg bg-gold text-black font-bold text-sm hover:brightness-110 transition-all"
+                >Get in touch</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="team"
+        class="py-16 sm:py-24 bg-white border-t border-black/10 reveal"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4"
+          >
+            <div>
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-terracotta-600 block mb-2"
+                >Our team</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-4xl font-bold text-sage-900"
+              >
+                The people behind MCCO
+              </h2>
+            </div>
+            <p class="text-sm text-muted max-w-md">
+              Geologists, engineers, financiers and advisers working together
+              across the five divisions.
+            </p>
+          </div>
+          <div
+            class="relative"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Team members"
+          >
+            <div
+              id="team-viewport"
+              class="overflow-hidden -mx-2.5 touch-pan-y focus-visible:outline-gold"
+              tabindex="0"
+            >
+              <div
+                id="team-track"
+                class="flex transition-transform duration-500 ease-out motion-reduce:transition-none"
+              ></div>
+            </div>
+            <div class="mt-6 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-4">
+                <div id="team-dots" class="flex items-center gap-2"></div>
+                <span
+                  id="team-count"
+                  class="text-xs font-semibold text-muted tabular-nums"
+                  aria-live="polite"
+                ></span>
+              </div>
+              <div class="flex gap-2">
+                <button
+                  id="team-prev"
+                  type="button"
+                  aria-label="Previous members"
+                  class="w-11 h-11 rounded-md border border-black/15 flex items-center justify-center text-sage-900 hover:bg-sage-900 hover:text-gold transition-colors disabled:opacity-30 disabled:pointer-events-none"
+                >
+                  <svg
+                    class="w-5 h-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m15 18-6-6 6-6" />
+                  </svg>
+                </button>
+                <button
+                  id="team-next"
+                  type="button"
+                  aria-label="Next members"
+                  class="w-11 h-11 rounded-md border border-black/15 flex items-center justify-center text-sage-900 hover:bg-sage-900 hover:text-gold transition-colors disabled:opacity-30 disabled:pointer-events-none"
+                >
+                  <svg
+                    class="w-5 h-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="py-16 sm:py-24 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4"
+          >
+            <div>
+              <span
+                class="text-xs font-bold uppercase tracking-widest text-terracotta-600 block mb-2"
+                >Contact</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-4xl font-bold text-sage-900"
+              >
+                Reach MCCO directly
+              </h2>
+            </div>
+            <p class="text-sm text-muted max-w-md">
+              Mining Consulting Corporation Office. Call, write or visit us.
+            </p>
+          </div>
+          <div
+            id="contact-grid"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="bg-sage-900 text-linen border-t-4 border-gold">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10"
+      >
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-2.5 mb-4">
+            <svg
+              class="w-7 h-7"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#D4AF5A"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 3h12l4 6-10 13L2 9Z" />
+              <path d="M11 3 8 9l4 13 4-13-3-6" />
+              <path d="M2 9h20" /></svg
+            ><span class="font-serif text-2xl font-bold text-white">MCCO</span>
+          </div>
+          <p class="text-sm text-linen/60 leading-relaxed">
+            Mining Consulting Corporation Office. Mining, petroleum,
+            construction, corporate advisory and real estate.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold mb-4">
+            Divisions
+          </h4>
+          <ul id="foot-divisions" class="space-y-2 text-sm text-linen/70"></ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold mb-4">
+            Company
+          </h4>
+          <ul class="space-y-2 text-sm text-linen/70">
+            <li><a class="hover:text-white" href="#overview">About</a></li>
+            <li><a class="hover:text-white" href="#why">Why MCCO</a></li>
+            <li>
+              <a class="hover:text-white" href="#leadership">Leadership</a>
+            </li>
+            <li><a class="hover:text-white" href="#team">Team</a></li>
+            <li><a class="hover:text-white" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold mb-4">
+            Contact
+          </h4>
+          <!-- TODO: vraies coordonnées -->
+          <ul class="space-y-2 text-sm text-linen/70">
+            <li>
+              <a
+                class="hover:text-white"
+                href="mailto:Mcco.service@outlook.fr"
+              ></a>
+            </li>
+            <li>+242 0410 7111</li>
+            <li>+277 888 483 49</li>
+            <li>136,Avenue allée du chaillu, Brazzaville/Republic of congo</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <!-- TODO: numéro d'enregistrement / TVA -->
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-xs text-linen/50 flex flex-col sm:flex-row justify-between gap-2"
+        >
+          <span
+            >© <span id="year"></span> MCCO – Mining Consulting Corporation
+            Office. Reg No CG-BZV-01-2026-A10-01628. All rights reserved.</span
+          >
+          <a href="#top" class="hover:text-white">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
