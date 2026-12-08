@@ -229,3 +229,18 @@ body {
     display: none !important;
   }
 }
+
+/* Tablette (459px à 1023px) : on masque le numéro RCCM pour alléger la ligne */
+@media (min-width: 459px) and (max-width: 1023px) {
+  #footer .copyright-reg {
+    display: none !important;
+  }
+}
+
+/* Mobile (<= 458px) : on masque le nom complet ET le numéro RCCM */
+@media (max-width: 458px) {
+  #footer .copyright-full-name,
+  #footer .copyright-reg {
+    display: none !important;
+  }
+}
