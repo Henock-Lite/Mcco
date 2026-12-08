@@ -1,11 +1,10 @@
-
-
 body {
   background: #faf8f5;
   color: #1e2421;
   font-family: "Plus Jakarta Sans", sans-serif;
   overflow-x: hidden;
 }
+
 .reveal {
   opacity: 0;
   transform: translateY(22px);
@@ -13,18 +12,22 @@ body {
     opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
+
 .reveal.visible {
   opacity: 1;
   transform: none;
 }
+
 .nav-link.active {
   color: #d4af5a;
   font-weight: 600;
   background: rgba(212, 175, 90, 0.14);
 }
+
 .fade {
   animation: fade 0.35s ease;
 }
+
 @keyframes fade {
   from {
     opacity: 0;
@@ -35,10 +38,12 @@ body {
     transform: none;
   }
 }
+
 :focus-visible {
   outline: 3px solid #d4af5a;
   outline-offset: 3px;
 }
+
 @media (prefers-reduced-motion: reduce) {
   .reveal {
     opacity: 1;
@@ -50,5 +55,177 @@ body {
   }
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* Mobile très compact (<= 458px) */
+@media (max-width: 458px) {
+  #footer > div:first-child {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+    padding-top: 2.25rem !important;
+    padding-bottom: 2.25rem !important;
+  }
+
+  /* Masque la description et les listes Divisions / Company */
+  #footer > div:first-child > div:nth-child(1) p,
+  #footer > div:first-child > div:nth-child(2),
+  #footer > div:first-child > div:nth-child(3) {
+    display: none !important;
+  }
+
+  /* Met en valeur le bloc Contact */
+  #footer > div:first-child > div:nth-child(4) {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(212, 175, 90, 0.25);
+    border-radius: 0.75rem;
+    padding: 1rem 1.25rem;
+  }
+
+  /* Barre du bas : bouton Back to top visible au-dessus */
+  #footer > div:last-child > div {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+    align-items: flex-start !important;
+    gap: 0.75rem !important;
+  }
+
+  #footer > div:last-child a[href="#top"] {
+    display: inline-flex !important;
+    align-items: center;
+    padding: 0.5rem 0.9rem;
+    border-radius: 0.5rem;
+    background-color: #d4af5a;
+    color: #000000;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-decoration: none;
+  }
+}
+
+/* Tablette & écrans intermédiaires (459px à 1023px) */
+@media (min-width: 459px) and (max-width: 1023px) {
+  #footer > div:first-child {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 2rem 1.5rem !important;
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  #footer > div:first-child > div {
+    display: block !important;
+    min-width: 0;
+  }
+
+  #footer > div:first-child > div:nth-child(1) p {
+    display: block !important;
+    margin-top: 0.75rem;
+  }
+
+  /* Encadre légèrement le bloc Contact pour le rendre lisible sur tablette */
+  #footer > div:first-child > div:nth-child(4) {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(212, 175, 90, 0.25);
+    border-radius: 0.75rem;
+    padding: 1.15rem 1.25rem;
+  }
+
+  /* Barre du bas : alignement horizontal propre avec Back to top visible */
+  #footer > div:last-child > div {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 1rem !important;
+  }
+
+  #footer > div:last-child a[href="#top"] {
+    display: inline-flex !important;
+    align-items: center;
+    padding: 0.45rem 0.85rem;
+    border-radius: 0.5rem;
+    background-color: #d4af5a;
+    color: #000000;
+    font-weight: 700;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+}
+
+/* Ajustements spécifiques autour de 616px (tablette étroite) */
+@media (min-width: 560px) and (max-width: 767px) {
+  #footer > div:first-child {
+    gap: 1.5rem 1.25rem !important;
+  }
+
+  .team-slide article {
+    padding: 1.5rem !important;
+  }
+
+  .team-slide h3 {
+    font-size: 1.35rem !important;
+  }
+}
+
+/* Empêche le carrousel d'équipe de faire déborder la page sous 350px */
+#team,
+#team .overflow-hidden,
+.team-carousel,
+.team-track {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.team-slide {
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box;
+}
+
+.team-slide article {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 480px) {
+  .team-slide article {
+    padding: 1.25rem !important;
+  }
+
+  .team-slide h3 {
+    font-size: 1.25rem !important;
+  }
+}
+
+@media (max-width: 249px) {
+  #footer > div:first-child,
+  #footer > div:last-child > div {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+    gap: 0.75rem !important;
+  }
+
+  #footer a,
+  #footer p,
+  #footer span,
+  #footer li,
+  h1,
+  h2,
+  h3 {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  h1 {
+    font-size: 1.4rem !important;
+  }
+}
+
+@media (max-width: 458px) {
+  #footer .footer-address {
+    display: none !important;
   }
 }
